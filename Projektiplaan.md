@@ -22,7 +22,7 @@ Projekti eesmärk on luua süsteem, kus inimesed saavad omavahel suhelda. Suhtle
 ### Iteratsioon 3 - Süsteemi põhieesmärgi täitmise funktsiooni loomine
 * Üksteisele kirjade parandamine ja eelneva valesti kirja nägemine - Rasmus, Igor 
 * Andmebaasi täiendus parandatud kirjete salvestamiseks - Karl
-<br>
+
 Nice to have:
 * Stiili ja disaini kompleksemaks teha - Rasmus, Karl, Igor
 
