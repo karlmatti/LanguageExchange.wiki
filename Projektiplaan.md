@@ -25,7 +25,7 @@ Projekti eesmärk on luua süsteem, kus inimesed saavad omavahel suhelda. Suhtle
 
 Nice to have:
 * Stiili ja disaini kompleksemaks teha - Rasmus, Karl, Igor
-* Lisaks sõnumitele saata ka helisalvestusi
+* Lisaks saaks sõnumeid saata ka heli kujul
 
 
 
