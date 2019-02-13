@@ -24,8 +24,9 @@ Projekti eesmärk on luua süsteem, kus inimesed saavad omavahel suhelda. Suhtle
 * Andmebaasi täiendus parandatud kirjete salvestamiseks - Karl
 
 Nice to have:
-* Stiili ja disaini kompleksemaks teha - Rasmus, Karl, Igor
-* Lisaks saaks sõnumeid saata ka heli kujul
+* Stiili ja disaini kompleksemaks teha - Rasmus, Karl
+* Lisaks saaks sõnumeid saata ka heli kujul - Igor
+
 
 
 
