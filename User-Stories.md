@@ -1,7 +1,8 @@
 # User Stories
 
 ## Sisselogimine Google kontoga
-* Selleks, et siseneda meie veebilehele on vaja olemasolu google kontost, mida saab teha gmail.com.
+* Kasutajana soovin siseneda veebilehele kasutades oma Google'i kontot, mille tegin www.gmail.com lehel.
+* Kasutajana tahaks sisse logides 
 * Inimene kes ei ole sisseloginud näeb ainult esilehte ja kohta kus ta saab sisse logida.
 * Inimene kes on sisseloginud näeb esilehte ja kohta kus ta saab välja logida.
 
