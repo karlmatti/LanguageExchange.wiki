@@ -60,7 +60,7 @@ Sugu: Naine või Mees
 Vanus: 16-35
 
 Haridus: 
--keskharidus
+- keskharidus
 - kõrkharidus
 
 Elukoht: mis iganes
