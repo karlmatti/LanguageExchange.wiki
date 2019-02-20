@@ -18,53 +18,40 @@ Tänaseks on vaja palju erinevaid platvorme tutvumiseks (meetings), kuid turul p
 Internetikeskkond
 
 ## Turud:
-
-All over the world
+Kõik riigid
 
 ## Kas ja millist probleemi te lahendate?
 
-Anname võimalust kasutajatele (inimestele) väga produktiivselt õppida keelt tore, ilus, ja mugava keskkonnas
+Anname võimalust kasutajatele väga produktiivselt õppida keelt ilusas ja mugavas keskkonnas.
 
 ## Tulemus:
 
-Kasutaja saab teha sisseloogimist Google accaunti abil. Tema täidab ankeet endast (nimi, vanus, huvid, emakeeled, keeled mis valdab, keeled mis kavatsed õppida jne). Selle info baasil otsing näitab kasutajaid kes maksimaalselt hästi sobivad sulle tutvustamiseks ja suhtlemiseks.
+Kasutaja saab teha sisseloogimist Google accounti abil. Tema täidab ankeedi endast (nimi, vanus, huvid, emakeeled, keeled mis valdab, keeled mis kavatsed õppida jne). Selle info baasil otsing näitab kasutajaid, kes sobivad hästi sinuga tutvumiseks ja suhtlemiseks.
 
 ## Klient, sihtrühm, kasutaja:
 
-1.Inimesed kellel on huvi keelt õppida
+1. Noored
 
+Nende vajadused:
+- uute keelte õppimine
+- saada uusi tutvuseid
+- reisida
 
-Tema vajadus:
-- keele õppimiseks
-- teha uut tutvumisi
-- reisimiseks. 
-
-Ostuharjumused: ???
-
-Hinnatase: pigem eelistab inimesi hea pildiga
-
-Hirmud: ???
+Hirmud: 
+- ei ole normaalseid inimesi, kellega õppida keeli
+- andmete kadumine
 
 Teenuse ootused:
 
 - stabiilne töö
-
-- Ootsing töötaks korektselt
-
+- otsing töötaks korrektselt
 - kasutajale meeldiks aega veeta selles apis
-
-- Mugav Interface
+- mugav kasutajaliides
 
 Sugu: Naine või Mees
 
-Vanus: 16-35
+Vanus: 18-35
 
-Haridus: 
+Haridus:
 - keskharidus
-- kõrkharidus
-
-Elukoht: mis iganes
-
-Perek.staatus: ei sõltu
-
-Lapsed: ei sõltu
+- kõrgharidus
