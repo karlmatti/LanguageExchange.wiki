@@ -5,26 +5,30 @@ Projekti eesmärk on luua süsteem, kus inimesed saavad omavahel suhelda. Suhtle
 ### Iteratsioon 1 - Süsteemi ärianalüüs ning kasutajate süsteemi loomine
 * Süsteemi eesmärkide ja kasutajate detailse vaadete kirja panemine - Igor
 * Süsteemi prototüübi valmistamine kasutades ainult HTML ja CSS'i - Rasmus
-* Andmebaasiskeemi loomine kasutajate info hoidmiseks - Karl
+* Andmebaasiskeemi loomine kasutajate info hoidmiseks - Igor
+* CRUD meetodite loomine andmete käitlemiseks - Igor
+* Spring booti ja Vue näite loomine, mida arendada - Karl
 * Kasutaja sisselogimisvõimalus Google'i kasutajaga - Karl
+* Kasutaja sisestab esmased andmed vormi kaudu andmebaasi, kui pole juba seal - Karl
 * Kasutajale anda võimalus vaadata oma profiili - Igor
 * Kasutaja saab muuta ja lisada andmeid oma profiilil (foto, huvid, keeled, sugu, vanus) - Igor
-* Front-end ja back-end sidumine - Rasmus, Karl, Igor
+* Front-end ja back-end sidumine - Karl, Igor
 
 ### Iteratsioon 2 - Kasutajatele funktsioonide lisamine
-* Saad otsida teisi kasutajaid - Rasmus
-* Saad teiste profiile vaadata - Rasmus
+* Saab kasutajaga välja logida - Karl
+* Saad otsida teisi kasutajaid - Karl
 * Saad teisi sõbraks lisada - Karl
+* Saad teiste profiile vaadata - Karl
 * Saab teistele kirju saata - Igor
 * Andmebaasi täiendus kirjade saatmiseks - Igor 
-* Front-end ja back-end sidumine - Rasmus, Karl, Igor 
+* Front-end ja back-end sidumine - Rasmus
+* Stiili ja disaini paremaks tegemine - Rasmus
 
 ### Iteratsioon 3 - Süsteemi põhieesmärgi täitmise funktsiooni loomine
-* Üksteisele kirjade parandamine ja eelneva valesti kirja nägemine - Rasmus, Igor 
+* Üksteise kirjade parandamine ja eelneva vale kirja nägemine - Igor 
 * Andmebaasi täiendus parandatud kirjete salvestamiseks - Karl
-
-Nice to have:
 * Stiili ja disaini kompleksemaks teha - Rasmus, Karl
+Nice to have
 * Lisaks saaks sõnumeid saata ka heli kujul - Igor
 
 
