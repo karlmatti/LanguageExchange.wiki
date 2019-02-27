@@ -10,11 +10,13 @@
 ## Andmete muutmine
 * Kasutajana, kui olen sisseloginud, siis tahan muuta oma profiilil sugu, vanust, nime, elukohta, telefoninumbrit, emakeelt, praegu õpitavat keelt ja huve.
 
-## Inimeste sõbraks lisamine
+## Kasutajate sõbraks lisamine
 * Kasutajana, kui olen sisseloginud, siis tahan otsida teisi inimesi huvide, keelte ja nende nime järgi.
 * Kasutajana, otsitud inimesed, saan lisada sõbraks.
 
-## Inimestel on võimalus suhelda omavahel
+## Kasutajatel on võimalus suhelda omavahel
 * Kasutajana saan kirjutada sõnumeid oma sõpradele.
+
+## Kasutajad saavad omavahelisi kirju parandada
 * Kasutajana saan sõprade kirjutatud sõnumeid parandada.
 * Kasutajana näen lisaks parandatud sõnumitele ka eelmist sõnumit, mida parandati.
