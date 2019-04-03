@@ -25,11 +25,13 @@ Projekti eesmärk on luua süsteem, kus inimesed saavad omavahel suhelda. Suhtle
 * Stiili ja disaini paremaks tegemine - Rasmus
 
 ### Iteratsioon 3 - Süsteemi põhieesmärgi täitmise funktsiooni loomine
-* Üksteise kirjade parandamine ja eelneva vale kirja nägemine - Igor 
-* Andmebaasi täiendus parandatud kirjete salvestamiseks - Karl
-* Stiili ja disaini kompleksemaks teha - Rasmus, Karl
-Nice to have
-* Lisaks saaks sõnumeid saata ka heli kujul - Igor
+* Front-end testid – Rasmus	
+* Stiili ja disaini arendamine – Rasmus	
+* Sõbrakutsed – Karl
+* Pildi lisamine oma profiilile – Karl	
+* Omavaheliste kirjade parandamine – Igor		
+* Deploymine – Karl, Rasmus, Igor
+
 
 
 
