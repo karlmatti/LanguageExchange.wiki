@@ -24,7 +24,7 @@ Projekti eesmärk on luua süsteem, kus inimesed saavad omavahel suhelda. Suhtle
 * Front-end ja back-end sidumine - Rasmus
 * Stiili ja disaini paremaks tegemine - Rasmus
 
-### Iteratsioon 3 - Süsteemi põhieesmärgi täitmise funktsiooni loomine
+### Iteratsioon 3 - Deploymine
 * Front-end testid – Rasmus	
 * Stiili ja disaini arendamine – Rasmus	
 * Sõbrakutsed – Karl
