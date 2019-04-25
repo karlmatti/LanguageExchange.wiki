@@ -1,1 +1,1 @@
-![](https://www.upload.ee/files/9871493/Untitled_Diagram.jpeg.png.html)
+![](https://www.upload.ee/image/9871493/Untitled_Diagram.jpeg.png)
