@@ -1,1 +1,2 @@
-![](https://www.upload.ee/image/9871493/Untitled_Diagram.jpeg.png)
+![](https://raw.githubusercontent.com/karlmatti/LanguageExchange/cb6c866edd78833f68fa0f65b7e8572cac136bc6/diagrams/sequence-diagram.png)
+![](https://raw.githubusercontent.com/karlmatti/LanguageExchange/cb6c866edd78833f68fa0f65b7e8572cac136bc6/diagrams/class-diagram.png)
